@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Gusto (Plus & Premium Plans)](https://gusto.com)**  
-
-  All-in-one HR, full-service payroll, benefits, and dedicated HR advisory platform offering certified HR pros, state tax registration, employee handbook builders, and compliance alerts.
-
-
-
-- **[Rippling](https://rippling.com)**  
-
-  Unified Workforce Management platform connecting Core HRIS, global EOR/payroll, PEO services, benefits, IT device/app provisioning, and compliance enforcement on a single employee graph.
-
-
-
-- **[Workday HCM](https://workday.com)**  
-
-  Cloud-native enterprise Human Capital Management platform uniting global HR, payroll, workforce planning, skills cloud, compensation, and embedded People Analytics.
-
-
-
-- **[TriNet](https://trinet.com)**  
-
-  Full-service Professional Employer Organization (PEO) providing enterprise-grade HR consulting, payroll, workers' compensation, compliance risk mitigation, and benefits administration.
-
-
-
-- **[Insperity](https://insperity.com)**  
-
-  Comprehensive HR outsourcing and PEO solution offering dedicated HR specialists, compliance guidance, payroll administration, employee handbooks, and performance management tools.
-
-
-
-- **[ADP TotalSource](https://adp.com)**  
-
-  IRS-certified PEO and HR advisory suite combining dedicated HR Business Partners, multi-state payroll/tax compliance, benefits, and workforce analytics.
-
-
-
-- **[Paycom](https://paycom.com)**  
-
-  Single-database cloud HR and payroll platform featuring employee-driven payroll verification (Beti), talent acquisition, time/labor management, and compliance reporting.
-
-
-
-- **[Paylocity](https://paylocity.com)**  
-
-  Cloud HR and payroll suite combining automated tax compliance, benefits administration, employee recognition (Impressions), pulse surveys, and learning management.
-
-
-
-- **[HiBob (Bob)](https://hibob.com)**  
-
-  Modern, people-first cloud HRIS built for hybrid and global organizations offering dynamic org charts, compensation cycles, engagement surveys, time tracking, and payroll hubs.
-
-
-
-- **[Deel](https://deel.com)**  
-
-  Global HR, Employer of Record (EOR), contractor management, and multi-country payroll platform automating international labor compliance, visa support, and IT equipment across 150+ countries.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Gusto (Plus & Premium Plans)](https://gusto.com)** | All-in-one HR, full-service payroll, benefits, and dedicated HR advisory platform offering certified HR pros, state tax registration, employee handbook builders, and compliance alerts. | **$80/mo base + $12/employee/mo** (Plus); **$180/mo base + $22/employee/mo** (Premium); Simple starts at $49/mo + $6/person/mo | **0-day free trial**; free account creation to explore the dashboard, but running live payroll requires a paid plan |
+| **[Rippling](https://rippling.com)** | Unified Workforce Management platform connecting Core HRIS, global EOR/payroll, PEO services, benefits, IT device/app provisioning, and compliance enforcement on a single employee graph. | **$8/employee/mo** base platform (plus ~$40/mo base fee; Payroll, Benefits & IT modules priced separately) | **0-day standard free trial**; **6 months free** for eligible US venture-backed startups via the Rippling Startup Program |
+| **[Workday HCM](https://workday.com)** | Cloud-native enterprise Human Capital Management platform uniting global HR, payroll, workforce planning, skills cloud, compensation, and embedded People Analytics. | **$14–$45+/employee/mo** (estimated enterprise licensing; separate implementation fees) | **0-day free trial** for Core HCM (guided sales demo only; 30-day trial available only for Workday Adaptive Planning) |
+| **[TriNet](https://trinet.com)** | Full-service Professional Employer Organization (PEO) providing enterprise-grade HR consulting, payroll, workers' compensation, compliance risk mitigation, and benefits administration. | **$100–$150+/employee/mo** (estimated PEO administrative fee; 5+ employee minimum) | **0-day free trial**; no self-serve sandbox—requires a scheduled sales consultation and live demo |
+| **[Insperity](https://insperity.com)** | Comprehensive HR outsourcing and PEO solution offering dedicated HR specialists, compliance guidance, payroll administration, employee handbooks, and performance management tools. | **$150–$210+/employee/mo** (estimated PEO HR service fee; 5+ employee minimum) | **0-day free trial**; no self-serve tier—requires a custom consultation with a Business Performance Advisor |
+| **[ADP TotalSource](https://adp.com)** | IRS-certified PEO and HR advisory suite combining dedicated HR Business Partners, multi-state payroll/tax compliance, benefits, and workforce analytics. | **~$100–$180+/employee/mo** (estimated PEO fee or % of payroll; ~5+ employee minimum) | **0-day free trial** (co-employment PEO); self-guided online interactive demo tour available |
+| **[Paycom](https://paycom.com)** | Single-database cloud HR and payroll platform featuring employee-driven payroll verification (Beti), talent acquisition, time/labor management, and compliance reporting. | **$12–$18/employee/mo** (standalone payroll); **$25–$36/employee/mo** (full HCM suite) | **0-day free trial**; no self-serve sandbox—requires a scheduled sales consultation and demo |
+| **[Paylocity](https://paylocity.com)** | Cloud HR and payroll suite combining automated tax compliance, benefits administration, employee recognition (Impressions), pulse surveys, and learning management. | **$22–$32/employee/mo** (estimated mid-market suite; plus 10%–20% one-time setup fee) | **0-day standard free trial**; no permanent free tier—time-limited evaluation sandbox available only via sales rep |
+| **[HiBob (Bob)](https://hibob.com)** | Modern, people-first cloud HRIS built for hybrid and global organizations offering dynamic org charts, compensation cycles, engagement surveys, time tracking, and payroll hubs. | **$8–$15/employee/mo** (base Core HR); **$16–$25/employee/mo** (standard multi-module setup) | **0-day free trial**; no self-serve trial—personalized live demo and guided walkthrough via sales |
+| **[Deel](https://deel.com)** | Global HR, Employer of Record (EOR), contractor management, and multi-country payroll platform automating international labor compliance, visa support, and IT equipment across 150+ countries. | **$49/contractor/mo** (Contractor Management); **$325+/contractor/mo** (COR); **$599/employee/mo** (EOR) | **0-day free trial** for employers (sales demo only); **free forever** for contractors/freelancers to create profiles and receive payments |
 
 
 
